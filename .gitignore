@@ -1,0 +1,38 @@
+# Python virtual environment
+backend/venv/
+
+# Environment variables (API keys, DB password — never commit)
+backend/.env
+
+# FAISS index (auto-generated, large binary files)
+vector_store/
+
+# Uploaded documents (personal/company data)
+data/uploads/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Frontend dependencies
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Keep uploads folder but ignore its contents
+data/uploads/*
+!data/uploads/.gitkeep
+
+vector_store/*
+!vector_store/.gitkeep
